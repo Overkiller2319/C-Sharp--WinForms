@@ -1,0 +1,16 @@
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\bin\Debug\net10.0-windows\WinFormsGame.exe
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\bin\Debug\net10.0-windows\WinFormsGame.deps.json
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\bin\Debug\net10.0-windows\WinFormsGame.runtimeconfig.json
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\bin\Debug\net10.0-windows\WinFormsGame.dll
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\bin\Debug\net10.0-windows\WinFormsGame.pdb
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.Form1.resources
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.csproj.GenerateResource.cache
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.AssemblyInfoInputs.cache
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.AssemblyInfo.cs
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.csproj.CoreCompileInputs.cache
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.dll
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\refint\WinFormsGame.dll
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.pdb
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\WinFormsGame.genruntimeconfig.cache
+C:\Users\michel\Documents\C#\Game\WinFormsGame\WinFormsGame\obj\Debug\net10.0-windows\ref\WinFormsGame.dll
